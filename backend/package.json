@@ -1,0 +1,16 @@
+{
+  "name": "spotsaver-backend",
+  "version": "1.0.0",
+  "description": "Mock Express API for the SpotSaver mobile app.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
